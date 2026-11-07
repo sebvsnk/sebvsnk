@@ -34,6 +34,7 @@
   <img src="https://streak-stats.demolab.com?user=sebvsnk&locale=es&background=0D0B09&border=8B6F3A&ring=C9A227&fire=E0B84F&currStreakLabel=E8D9B0&sideLabels=E8D9B0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A89F8A&stroke=3A2E1E&border_radius=10" alt="Racha de contribuciones" />
 </p>
 
+<!-- SNAKE: se activa cuando GitHub Actions vuelva a funcionar en la cuenta
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sebvsnk/sebvsnk/output/snake-dark.svg" />
@@ -41,5 +42,6 @@
     <img alt="Serpiente comiéndose mi gráfico de contribuciones" src="https://raw.githubusercontent.com/sebvsnk/sebvsnk/output/snake-dark.svg" />
   </picture>
 </p>
+SNAKE -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b6f3a,45:2b2117,100:0d0b09&height=110&section=footer" width="100%" alt="" />
