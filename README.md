@@ -18,6 +18,7 @@
 
 - 🛠️ Construyo sitios y aplicaciones web de punta a punta: frontend, API, base de datos y despliegue.
 - ⚡ Hoy trabajo sobre todo con **TypeScript**, **Next.js**, **Node/Express**, **Prisma** y **PostgreSQL**.
+- 📱 Apps móviles con **React Native + Expo** para Android, con avisos push (Firebase) y pagos integrados.
 - 🎨 También desarrollo **temas de WordPress a medida** en PHP.
 - 🌎 Desde Chile · Portafolio en [noirdev.cl](https://noirdev.cl)
 
@@ -25,7 +26,8 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,prisma,postgres,tailwind&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Prisma, PostgreSQL, Tailwind" /><br/>
-  <img src="https://skillicons.dev/icons?i=vite,php,wordpress,cs,dotnet,docker,nginx,git,github&theme=dark" alt="Vite, PHP, WordPress, C#, .NET, Docker, nginx, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=vite,php,wordpress,cs,dotnet,docker,nginx,git,github&theme=dark" alt="Vite, PHP, WordPress, C#, .NET, Docker, nginx, Git, GitHub" /><br/>
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,firebase,supabase,cloudflare,sentry,vitest,py,ubuntu&theme=dark" alt="Android Studio, Kotlin, Firebase, Supabase, Cloudflare, Sentry, Vitest, Python, Ubuntu" />
 </p>
 
 ### 📈 Actividad
